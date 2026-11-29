@@ -307,6 +307,13 @@
   pela usuária ("agora foi"). Enviar como "\u00a0" nas variables JSON (digitado direto vira espaço comum e não funciona). €27,70 (riscado €38,40), custo €10,9–12,8. Packs ESCOVA2 (10%,
   2317615497565) / ESCOVA3 (15%, 2317615530333), ângulo presente/irmãos: rotulo_nome "Escovas", incluída em datas_produtos.
   nota "-", esconder_tamanhos "sim".
+- Serena · Massageador Íntimo Sem Fio com Controle por App (16732628812125, handle `serena`, template `serena`, 29/11/2026):
+  produto ADULTO (ovo vibratório vestível, fornecedor Bingoxxo B2710 — não usar marca). Fatos: app Love Spouse (Bluetooth,
+  iOS/Android; modos clássico/música/movimento/interativo à distância c/ vídeo), silicone, USB, não liga carregando, embalagem
+  discreta. Ref. Lovense Lush 4 (não copiar marca/claims) e mynumy.nl (bloqueado aqui). Copy elegante "bem-estar/autoconhecimento",
+  sem termos explícitos, sem "grau médico"/"orgasmo instantâneo"/nº de velocidades (fornecedor diz 8 e 9). Opção "Cor: Rosa".
+  Packs DESLIGADOS. nota "-", esconder_tamanhos "sim", FAQ 18+/lubrificante à base de água. €37,70 (riscado €72,48), custo €9,82.
+  AVISEI: Meta proíbe anúncio de produto adulto/brinquedo sexual (texto cuidadoso não resolve; não ajudar a disfarçar).
 - Cinto Legacy Belt (16610465382749): material é PU (couro sintético) + metal — nunca escrever "couro genuíno".
   Opções já em pt-BR (Cor: Branco/Preto/Amarelo/Azul/Caramelo/Vermelho/Café; Comprimento: 105 cm).
 
