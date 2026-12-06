@@ -82,7 +82,7 @@
   texto do 3º pack conforme a data (semana Black Friday → Natal até 25/12 → Ano Novo até 06/01 → Dia dos Namorados até 14/02
   → Dia do Pai até 19/03 → Dia da Mãe até o 1º domingo de maio → "para você e a família" → Natal a partir de 01/11).
   Para incluir um produto: pôr `rlp.rotulo_nome` no produto e acrescentar o gid na lista da LOJA
-  `shop.metafields.rlp.datas_produtos` (list.product_reference). Hoje: VibraFlex, ShapeFlex, Body de Renda (26/11) e Escova Sonic Kids (28/11). Não usar em suplemento (Núvia = meses).
+  `shop.metafields.rlp.datas_produtos` (list.product_reference). Hoje: VibraFlex, ShapeFlex, Body de Renda (26/11), Escova Sonic Kids (28/11) e Nightfall (06/12). Não usar em suplemento (Núvia = meses).
 - Packs padrão: 2 peças = 10%, 3 peças = 15%, com cupom próprio por produto (ex.: SUTIA2/3, MYLISS2/3).
 - 08/11/2026: ela pediu para pôr "4,8/5 · 10.000 clientes" em todos os produtos novos. NÃO fazer: nota/nº de
   clientes inventados é avaliação falsa (proibida na UE). Usar só avaliações reais (app de reviews) ou nota de
@@ -314,6 +314,12 @@
   sem termos explícitos, sem "grau médico"/"orgasmo instantâneo"/nº de velocidades (fornecedor diz 8 e 9). Opção "Cor: Rosa".
   Packs DESLIGADOS. nota "-", esconder_tamanhos "sim", FAQ 18+/lubrificante à base de água. €37,70 (riscado €72,48), custo €9,82.
   AVISEI: Meta proíbe anúncio de produto adulto/brinquedo sexual (texto cuidadoso não resolve; não ajudar a disfarçar).
+- Nightfall · Óculos de Sol Retrô Anos 70 (16745370616157, handle `nightfall`, template `sunglasses`, 06/12/2026): ângulo pedido
+  "Hollywood/Nova York anos 70, mulher empoderada". Fatos (fornecedor RAKREN — não usar marca): armação quadrada, lente 60×50 mm,
+  policarbonato, UV400, NÃO polarizado, "Filter Category 0" (!) no fornecedor → não citei categoria. Opções: "Cor" C0–C5 (nomes
+  PENDENTES, swatch_foto=sim) e "Embalagem: Sem estojo" (1 valor, some). C0 estava €14,99 (custo €12,02) → igualei a €33,77.
+  €33,77 (riscado €44,99), custo ~€10,6–12. Packs NIGHT2 (10%, 2319309373789)/NIGHT3 (15%, 2319309406557), ângulo presente,
+  rotulo_nome "Nightfall", incluído em datas_produtos (06/12/2026: VibraFlex, ShapeFlex, Body, Escovas, Nightfall).
 - Cinto Legacy Belt (16610465382749): material é PU (couro sintético) + metal — nunca escrever "couro genuíno".
   Opções já em pt-BR (Cor: Branco/Preto/Amarelo/Azul/Caramelo/Vermelho/Café; Comprimento: 105 cm).
 
