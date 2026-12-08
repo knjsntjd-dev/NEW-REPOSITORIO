@@ -82,7 +82,7 @@
   texto do 3º pack conforme a data (semana Black Friday → Natal até 25/12 → Ano Novo até 06/01 → Dia dos Namorados até 14/02
   → Dia do Pai até 19/03 → Dia da Mãe até o 1º domingo de maio → "para você e a família" → Natal a partir de 01/11).
   Para incluir um produto: pôr `rlp.rotulo_nome` no produto e acrescentar o gid na lista da LOJA
-  `shop.metafields.rlp.datas_produtos` (list.product_reference). Hoje: VibraFlex, ShapeFlex, Body de Renda (26/11), Escova Sonic Kids (28/11) e Nightfall (06/12). Não usar em suplemento (Núvia = meses).
+  `shop.metafields.rlp.datas_produtos` (list.product_reference). Hoje: VibraFlex, ShapeFlex, Body de Renda (26/11), Escova Sonic Kids (28/11), Nightfall (06/12) e Depilador 4 em 1 (08/12). Não usar em suplemento (Núvia = meses).
 - SEO GOOGLE (06/12/2026, pedido dela "sempre"): em TODO produto, SEO focado em palavra-chave de busca: título SEO ≤60 car.
   começando pela palavra-chave genérica (ex.: "Óculos de Sol Feminino Retrô…"), meta ≤155 car. com a palavra-chave + sinônimo
   usado em Portugal ("mulher") e no Brasil ("feminino"), 1ª frase da descrição com a palavra-chave, handle com palavra-chave
@@ -147,7 +147,8 @@
 - Depilador 4 em 1 (16654988935517, handle `kit-depilador`, template `kit4em1` criado pela usuária = cópia do
   modelo-rodrigues, 21/10/2026): é BARBEADOR/aparador (lâmina inox, corta rente) — não arranca pela raiz; não prometer
   pelo que demora a crescer. Bateria NiMH 600 mAh, até 60 min, carregar só em 5 V/1 A. Packs desligados,
-  esconder_tamanhos=sim, sem estrelas. O template kit4em1 ainda tem vídeos da FlexFit e a calculadora (invisível,
+  esconder_tamanhos=sim, sem estrelas. 08/12 (pedido dela): preço €42,70 (riscado €48,60, custo €17,88); packs LIGADOS DEPILA2 (10%,
+  2319705473373)/DEPILA3 (15%, 2319705506141), ângulo presente, rotulo_nome "Depiladores", em datas_produtos. O template kit4em1 ainda tem vídeos da FlexFit e a calculadora (invisível,
   produto sem tamanho) — a usuária deve ocultar as seções de vídeo no editor.
 - Shorts Modelador FlexFit Control (16473989120349, handle `controlflexfit`, template `mod-rdg-lag-flexfit` criado pela
   usuária, 31/10/2026): a usuária chama de "lag modeladora". Sem ficha do fornecedor nem SKU — copy usa só fatos
