@@ -82,7 +82,7 @@
   texto do 3º pack conforme a data (semana Black Friday → Natal até 25/12 → Ano Novo até 06/01 → Dia dos Namorados até 14/02
   → Dia do Pai até 19/03 → Dia da Mãe até o 1º domingo de maio → "para você e a família" → Natal a partir de 01/11).
   Para incluir um produto: pôr `rlp.rotulo_nome` no produto e acrescentar o gid na lista da LOJA
-  `shop.metafields.rlp.datas_produtos` (list.product_reference). Hoje: VibraFlex, ShapeFlex, Body de Renda (26/11), Escova Sonic Kids (28/11), Nightfall (06/12) e Depilador 4 em 1 (08/12). Não usar em suplemento (Núvia = meses).
+  `shop.metafields.rlp.datas_produtos` (list.product_reference). Hoje: VibraFlex, ShapeFlex, Body de Renda (26/11), Escova Sonic Kids (28/11), Nightfall (06/12), Depilador 4 em 1 (08/12) e Calça Executive Sculpt (27/12, rotulo_nome "Calças", bundle1 "1 Calça Executive Sculpt"). Não usar em suplemento (Núvia = meses).
 - SEO GOOGLE (06/12/2026, pedido dela "sempre"): em TODO produto, SEO focado em palavra-chave de busca: título SEO ≤60 car.
   começando pela palavra-chave genérica (ex.: "Óculos de Sol Feminino Retrô…"), meta ≤155 car. com a palavra-chave + sinônimo
   usado em Portugal ("mulher") e no Brasil ("feminino"), 1ª frase da descrição com a palavra-chave, handle com palavra-chave
