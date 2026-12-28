@@ -79,7 +79,11 @@
   (scroll-snap nativo) dentro do #mainShot com as fotos das miniaturas; dedo, miniatura e cor ficam sincronizados; a foto
   seguinte só baixa após o load. CSS no fim de `rodrigues-lp.css`. Templates antigos (main-product) já deslizavam.
   Feito SEM duplicar tema: theme_bash + theme_commit direto no MAIN 212181975389 (o commit fica guardado e só vai ao ar com
-  theme_publish, que exige o "sim" dela). USAR ESTE FLUXO daqui p/ frente. theme_bash/screenshot têm limite: esperar ~40 s entre chamadas.
+  theme_publish, que exige o "sim" dela; se der "changed_on_shopify", action rebase e publicar de novo). PUBLICADO 28/12. USAR ESTE FLUXO daqui p/ frente. theme_bash/screenshot têm limite: esperar ~40 s entre chamadas.
+- SEM TEXTO DE TROCA (28/12/2026, pedido dela): não escrever "troca de tamanho em 7 dias/30 dias" em nenhum produto, seção ou selo;
+  usar "Frete grátis em todos os pedidos" / "Fale com a gente pelo contato da loja…". (Política de reembolso do rodapé fica: lei UE = 14 dias.)
+- SÍMBOLOS NOS BENEFÍCIOS (28/12/2026, pedido dela p/ TODOS): em todo produto preencher `rlp.beneficio_1/2/3_icone` (single_line_text_field):
+  corpo, coracao, olho, bolso, escudo, relogio, estrela, folha — nunca deixar só o ✓ ("visto"). Snippet `rlp-beneficio-icone`. Feito em 22 produtos.
 - PACKS COM ÂNGULO DE PRESENTE (24/11/2026, "salve na memória", ela AMOU no VibraFlex): em produto novo que sirva de
   presente, usar rótulos `bundle1_rotulo` "1 <Nome>", `bundle1_sub` "Para você", `bundle2_rotulo` "2 <Nome> · você + 1 presente",
   `bundle3_rotulo` "3 <Nome> · presentes de <data>", `bundle_unidade` "unidade", bundle_titulo "Leve um para presentear e pague menos".
@@ -361,7 +365,7 @@
 - Cores nativas (metaobject `shopify--color-pattern`) já renomeadas para pt-BR (Preto, Branco, Rosa…).
   Exceção: opção "Color"/"Black" do FlexFit (16405367652701) continua em inglês porque a Shopify bloqueia
   mudanças nessa opção enquanto houver variante sem SKU.
-- Prazos do modelo RLP: entrega 5 a 7 dias úteis; troca de tamanho em 7 dias (não 30).
+- Prazos do modelo RLP: entrega 5 a 7 dias úteis. Não citar troca (ver "SEM TEXTO DE TROCA").
 - Moeda EUR / loja em Portugal: manter fatos como "IVA incluído" e "MB Way".
 
 ## Shopify / API
