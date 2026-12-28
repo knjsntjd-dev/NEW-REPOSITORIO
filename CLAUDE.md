@@ -82,6 +82,8 @@
   theme_publish, que exige o "sim" dela; se der "changed_on_shopify", action rebase e publicar de novo). PUBLICADO 28/12. USAR ESTE FLUXO daqui p/ frente. theme_bash/screenshot têm limite: esperar ~40 s entre chamadas.
 - SEM TEXTO DE TROCA (28/12/2026, pedido dela): não escrever "troca de tamanho em 7 dias/30 dias" em nenhum produto, seção ou selo;
   usar "Frete grátis em todos os pedidos" / "Fale com a gente pelo contato da loja…". (Política de reembolso do rodapé fica: lei UE = 14 dias.)
+  28/12: garantia de 30/60 dias retirada dos 24 templates antigos (selo → "Pagamento seguro"/"Envio com rastreio"; aba "Nossa garantia" e
+  rich_text_d7MAiq OCULTOS, não apagados). A página de FAQ (templates/page.faq.json) ainda fala em devolução 30 dias e frete grátis só > $50 (avisei).
 - SÍMBOLOS NOS BENEFÍCIOS (28/12/2026, pedido dela p/ TODOS): em todo produto preencher `rlp.beneficio_1/2/3_icone` (single_line_text_field):
   corpo, coracao, olho, bolso, escudo, relogio, estrela, folha — nunca deixar só o ✓ ("visto"). Snippet `rlp-beneficio-icone`. Feito em 22 produtos.
 - PACKS COM ÂNGULO DE PRESENTE (24/11/2026, "salve na memória", ela AMOU no VibraFlex): em produto novo que sirva de
