@@ -75,6 +75,11 @@
   na cópia "RODRIGUES RLP - selo pedidos dourado" `gid://shopify/OnlineStoreTheme/211612631389` — PUBLICADO e APROVADO
   ("perfeito, incrível"). PADRÃO para todos os produtos: selo dourado com nº real de pedidos; estrelas só com nota real.
   Ainda falso nos templates: título do video-reviews "Mais de 5.000 pessoas confiam em nós" (settings de template).
+- GALERIA COM ARRASTAR (28/12/2026, pedido dela p/ todos os produtos): `rodrigues-lp.js` monta um trilho `.rlp-trilho`
+  (scroll-snap nativo) dentro do #mainShot com as fotos das miniaturas; dedo, miniatura e cor ficam sincronizados; a foto
+  seguinte só baixa após o load. CSS no fim de `rodrigues-lp.css`. Templates antigos (main-product) já deslizavam.
+  Feito SEM duplicar tema: theme_bash + theme_commit direto no MAIN 212181975389 (o commit fica guardado e só vai ao ar com
+  theme_publish, que exige o "sim" dela). USAR ESTE FLUXO daqui p/ frente. theme_bash/screenshot têm limite: esperar ~40 s entre chamadas.
 - PACKS COM ÂNGULO DE PRESENTE (24/11/2026, "salve na memória", ela AMOU no VibraFlex): em produto novo que sirva de
   presente, usar rótulos `bundle1_rotulo` "1 <Nome>", `bundle1_sub` "Para você", `bundle2_rotulo` "2 <Nome> · você + 1 presente",
   `bundle3_rotulo` "3 <Nome> · presentes de <data>", `bundle_unidade` "unidade", bundle_titulo "Leve um para presentear e pague menos".
